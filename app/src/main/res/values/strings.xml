@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">CompuStores</string>
+        <string name="txt_stok">Stok:</string>
+        <string name="txt_tanpa_nama">Tanpa Nama</string>
+        <string name="txt_loading">Memuat data...</string>
+        <string name="txt_error_load">Gagal memuat data</string>
+        <string name="btn_retry">Coba Lagi</string>
+        <string name="content_desc_product">Foto Produk</string>
+
+        <string name="title_tambah_barang">Tambah Barang Baru</string>
+        <string name="label_nama_barang">Nama Barang</string>
+        <string name="label_kategori">Kategori (ex: Laptop)</string>
+        <string name="label_harga">Harga</string>
+        <string name="label_stok">Stok</string>
+        <string name="label_foto_url">Link Foto (URL)</string>
+        <string name="label_deskripsi">Deskripsi</string>
+        <string name="placeholder_url">https://...</string>
+        <string name="btn_simpan">Simpan Barang</string>
+
+        <string name="msg_success_add">Berhasil menambah barang!</string>
+    </resources>
